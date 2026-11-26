@@ -85,6 +85,15 @@ px.setup_logger()
 px.read_dotenv(file_path='.env')
 ```
 
+## Usage - Agent skills
+Just copy content of skills to your agent's skills folder, e.g., `~/.kimi-code/skills`.
+
+- `deepseek-search` - search the live web and fetch pages as Markdown via DeepSeek's Search & Fetch APIs, when the answer needs current information or the contents of a specific URL.
+- `office-docx` - create, read, edit, and validate Word documents (.docx).
+- `office-pptx` - create, read, edit, and validate PowerPoint presentations (.pptx).
+- `office-xlsx` - read, create, edit, and validate Excel workbooks, data, and formulas (.xlsx).
+ 
+
 ## Github Actions
 
 The github action workflow has been configured to run build, test and publish to pypi with cibuildwheel which builds cython extension for multiple python versions and platforms.
